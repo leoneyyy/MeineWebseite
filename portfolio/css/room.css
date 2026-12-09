@@ -1,0 +1,36 @@
+#room{position:fixed;inset:0;z-index:40;display:none;background:#05060a}
+#room.open{display:block}
+.rstage{position:absolute;inset:0;overflow:hidden}
+.back{position:absolute;right:32px;top:26px;z-index:5;font:500 12px 'Space Grotesk',sans-serif;letter-spacing:.05em;color:#F2EFE8;background:rgba(20,20,20,.6);border:1px solid rgba(242,239,232,.5);border-radius:99px;min-height:40px;padding:0 18px;cursor:pointer}
+.back:hover{background:var(--sig);border-color:var(--sig);color:#fff}
+@media (max-width:760px){.back{right:12px;top:14px}}
+#rc{position:absolute;inset:0;width:100%;height:100%;display:block;image-rendering:pixelated}
+.rhead{position:absolute;left:32px;top:28px;max-width:30rem;pointer-events:none}
+.rhead h2{font-weight:500;font-size:clamp(32px,4.2vw,56px);line-height:1.05;letter-spacing:-.04em;text-wrap:balance}
+.rhead p{margin-top:10px;color:var(--mid);font-size:15px}
+.rpanel{position:absolute;right:32px;bottom:32px;width:min(380px,calc(100% - 64px));background:rgba(12,14,22,.82);border:1px solid var(--line);border-radius:6px;padding:20px 22px;backdrop-filter:blur(8px)}
+.rpanel small{display:block;font:400 12px var(--mono);color:var(--acc);letter-spacing:.04em}
+.rpanel h3{font-weight:500;font-size:26px;letter-spacing:-.03em;margin:6px 0 8px}
+.rpanel p{font-size:15px;line-height:1.5;color:#d8d4cb;min-height:4.5em}
+.rbtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.rbtns button{font:500 12px 'Space Grotesk',sans-serif;letter-spacing:.04em;color:var(--ink);background:transparent;border:1px solid rgba(244,241,234,.35);border-radius:99px;min-height:36px;padding:0 14px;cursor:pointer;transition:background .2s,color .2s}
+.rbtns button[aria-pressed=true],.rbtns button:hover{background:var(--ink);color:var(--bg)}
+@media (max-width:760px){.rhead{left:16px;top:20px}.rhead p{font-size:13px}.rpanel{right:12px;left:12px;bottom:12px;width:auto;padding:14px 16px}.rpanel p{min-height:0;font-size:14px}.rpanel h3{font-size:21px}}
+/* Einheitlicher Stil in allen Welten: Papier-Etikett wie die Rückseite der Hüllen, kastige Knöpfe */
+.back{right:28px;top:24px;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#EDE5D0;background:rgba(0,0,0,.55);border:1px solid rgba(237,229,208,.75);border-radius:0;min-height:34px;padding:0 14px;text-shadow:none}
+.back::after{content:" / 戻る";font-family:var(--jp);letter-spacing:.1em;color:var(--acc)}
+.back:hover,.back:focus-visible{background:#EDE5D0;color:#16140f;border-color:#EDE5D0}
+.rpanel,.shud,.em-txt{background:#EDE5D0;color:#16140f;border:0;border-radius:3px;backdrop-filter:none;box-shadow:0 30px 70px -18px rgba(0,0,0,.85);text-shadow:none;font-family:'Noto Serif JP',Georgia,serif;position:absolute}
+.rpanel::before,.shud::before,.em-txt::before{content:attr(data-band);display:flex;justify-content:space-between;margin:-20px -22px 16px;padding:8px 22px;background:var(--tone,#E4472B);color:#EDE5D0;font:600 10px var(--mono);letter-spacing:.2em;text-transform:uppercase}
+.rpanel{transform:rotate(-.8deg);padding:20px 22px}
+.rpanel small{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#16140f;border-top:2px solid #16140f;border-bottom:1px solid #16140f;padding:6px 0}
+.rpanel h3{font:700 clamp(24px,2.4vw,32px)/1 'Noto Serif JP',Georgia,serif;text-transform:uppercase;letter-spacing:-.01em;margin:12px 0 8px}
+.rpanel p{color:#2a261d}
+.rbtns button,#sol .sbar button{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#EDE5D0;background:rgba(0,0,0,.55);border:1px solid rgba(237,229,208,.6);border-radius:0;min-height:32px;padding:0 11px;margin-left:-1px;text-shadow:none}
+.rpanel .rbtns button{color:#16140f;background:transparent;border-color:#16140f}
+.rbtns button[aria-pressed=true],.rbtns button:hover,#sol .sbar button[aria-pressed=true],#sol .sbar button:hover{background:#EDE5D0;color:#16140f;border-color:#EDE5D0}
+.rpanel .rbtns button[aria-pressed=true],.rpanel .rbtns button:hover{background:#16140f;color:#EDE5D0;border-color:#16140f}
+#sol .sbar{gap:0}
+.rhead h2,#sol .shead h2{font:700 clamp(26px,3vw,44px)/1.02 'Noto Serif JP',Georgia,serif;text-transform:uppercase;letter-spacing:-.01em;text-shadow:1.5px 0 rgba(255,59,48,.5),-1.5px 0 rgba(43,200,255,.4)}
+.rhead h2::after,#sol .shead h2::after{content:attr(data-jp);display:block;margin-top:10px;font:700 clamp(13px,1.3vw,17px) var(--jp);letter-spacing:.3em;color:var(--acc);text-shadow:none}
+.rhead p,#sol .shead p{font:400 13px/1.5 var(--mono);color:rgba(237,229,208,.7)}

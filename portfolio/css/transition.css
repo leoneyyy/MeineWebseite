@@ -1,0 +1,15 @@
+#pullbg{position:fixed;inset:0;z-index:59;background:#050607;opacity:0;pointer-events:none;display:none}
+.vcr{position:fixed;inset:0;pointer-events:none;z-index:80}
+.vcr canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.08;mix-blend-mode:screen}
+.vcr .fx{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.26) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.6) 100%)}
+.vcr .fx::after{content:"";position:absolute;left:0;right:0;height:20%;top:-25%;background:linear-gradient(transparent,rgba(255,255,255,.035),transparent);animation:roll 7s linear infinite}
+.vcr .mask{position:absolute;inset:clamp(4px,.8vw,12px);border-radius:3.2% / 5%;box-shadow:0 0 0 80px #000,inset 0 0 60px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.05)}
+.vcr .glass{position:absolute;inset:0;background:radial-gradient(ellipse 55% 35% at 20% 8%,rgba(255,255,255,.07),transparent 60%)}
+.vcr .vosd{position:absolute;top:auto;right:auto;left:clamp(20px,3vw,48px);bottom:clamp(18px,2.6vw,40px);font:400 clamp(15px,1.4vw,22px)/1 VT323,monospace;color:#7dff9a;letter-spacing:.06em;text-shadow:0 0 8px rgba(125,255,154,.6)}
+.vcr .flash{position:absolute;inset:0;background:#eef8ff;opacity:0}
+.vcr.boot .flash{animation:vcrBoot .7s ease-out}
+@keyframes vcrBoot{0%{opacity:.55}12%{opacity:.08}20%{opacity:.35}100%{opacity:0}}
+#proj,#em{text-shadow:1px 0 rgba(255,59,48,.35),-1px 0 rgba(43,200,255,.3)}
+#proj>*:not(.vcr),#em>*:not(.vcr){animation:flick 4s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.vcr .fx::after,.vcr.boot .flash,#proj>*,#em>*{animation:none}}
+#pull{position:fixed;z-index:60;pointer-events:none;display:none;border-radius:6px;object-fit:cover;box-shadow:0 30px 80px rgba(0,0,0,.6)}

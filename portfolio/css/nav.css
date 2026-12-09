@@ -1,0 +1,6 @@
+.nav-top{position:fixed;left:0;right:0;top:0;z-index:30;display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);padding:20px 28px;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;mix-blend-mode:difference;color:#fff}
+.nav-top a{text-decoration:none;position:relative;padding:8px 0}
+.nav-top a:after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav-top a:hover:after,.nav-top a:focus-visible:after{transform:scaleX(1)}
+.nav-top .me{margin-right:auto}
+@media (max-width:600px){.nav-top{padding:14px 16px;gap:16px}.nav-top .gh{display:none}}

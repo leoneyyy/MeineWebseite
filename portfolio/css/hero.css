@@ -1,0 +1,39 @@
+#hero{position:relative;height:260vh}
+.hstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000}
+#hc{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hosd{position:absolute;font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#f2f2f2;text-shadow:0 0 6px rgba(255,255,255,.35);pointer-events:none}
+.hosd.tl{left:28px;top:74px}.hosd.tr{right:28px;top:74px;text-align:right}
+.rec i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);margin-right:8px;vertical-align:-1px;animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hname{position:absolute;left:24px;right:24px;bottom:28px;font-weight:900;font-stretch:62%;font-variation-settings:'wdth' 62;text-transform:uppercase;font-size:clamp(78px,17vw,280px);line-height:.8;letter-spacing:-.01em;color:#f2f2f2;mix-blend-mode:difference;pointer-events:none;will-change:transform}
+.hside{position:absolute;right:28px;bottom:36px;max-width:22em;text-align:right;font:400 13px/1.5 var(--mono);color:#cfd0d3;letter-spacing:.04em;pointer-events:none}
+.hside b{display:block;color:#fff;font-weight:500}
+.hname .kana{display:block;font:700 clamp(14px,1.6vw,22px) var(--jp);letter-spacing:.3em;margin-top:14px;color:var(--acc);mix-blend-mode:normal}
+.hname,.hname .kana{color:transparent;mix-blend-mode:normal}
+.vjp{position:absolute;right:34px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font:700 clamp(22px,2.6vw,40px) var(--jp);letter-spacing:.35em;color:var(--acc);text-shadow:0 0 12px rgba(255,59,48,.85),0 0 32px rgba(255,59,48,.45);pointer-events:none}
+.sub{position:absolute;left:50%;bottom:16%;transform:translateX(-50%);width:min(90vw,760px);text-align:center;pointer-events:none;transition:opacity .6s}
+.sub span{display:block}
+#subde{font:400 clamp(18px,2vw,26px)/1.35 var(--jp);color:#FFE7A3;text-shadow:0 2px 0 rgba(0,0,0,.8),0 0 18px rgba(0,0,0,.6)}
+#subjp{margin-top:6px;font:400 clamp(13px,1.2vw,16px) var(--jp);color:rgba(255,231,163,.75);letter-spacing:.12em;text-shadow:0 2px 0 rgba(0,0,0,.8)}
+.hgar{display:flex;flex-direction:column;align-items:flex-start;gap:9px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:rgba(242,242,242,.75);z-index:3}
+.hgar .lbl span{font-family:var(--jp);color:var(--acc);margin-left:6px;letter-spacing:.2em}
+.hgar .sw{display:flex;gap:8px}
+.hgar .sw button{width:18px;height:18px;border-radius:50%;border:1px solid rgba(242,242,242,.5);background:var(--c);cursor:pointer;padding:0;transition:transform .2s}
+.hgar .sw button[aria-pressed=true]{outline:1px solid #f2f2f2;outline-offset:3px;transform:scale(1.1)}
+.hgar .row{display:flex}
+.hgar .row button{background:rgba(7,16,13,.55);border:1px solid rgba(242,242,242,.4);color:#f2f2f2;font:inherit;letter-spacing:inherit;text-transform:inherit;padding:6px 10px;margin-left:-1px;cursor:pointer}
+.hgar .row button[aria-pressed=true]{background:#f2f2f2;color:#07100d}
+.hgar .row button[aria-busy=true]{opacity:.6}
+.hgar .go{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important;margin-left:8px!important}
+.hgar .row button:first-child{margin-left:0}
+.hgar .go:disabled{opacity:.45;cursor:default}
+.hgar button:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+.hrace{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;font:400 clamp(64px,10vw,150px)/1 VT323,monospace;color:#f2f2f2;text-shadow:0 0 18px rgba(255,59,48,.8),3px 0 0 rgba(255,59,48,.7),-3px 0 0 rgba(43,227,138,.5);opacity:0;transition:opacity .25s}
+.hrace small{display:block;font:700 clamp(14px,1.6vw,22px) var(--jp);letter-spacing:.3em;color:var(--acc);margin-top:10px;text-shadow:none}
+.hrace.on{opacity:1}
+.hleft{position:absolute;left:28px;top:118px;display:flex;flex-direction:column;align-items:flex-start;gap:16px;max-width:min(52vw,440px);z-index:3}
+.hcred{font:400 10px/1.5 var(--mono);color:rgba(242,242,242,.5);letter-spacing:.04em}
+.hcred a{color:inherit}
+.hfade{position:absolute;inset:0;background:var(--bg);opacity:0;pointer-events:none}
+@media (max-width:700px){.hleft{left:16px;top:96px;max-width:calc(100vw - 32px)}.hrace{top:34%}}
+@media (max-width:700px){.vjp{right:12px;font-size:20px}.sub{bottom:34%}.hosd.tl,.hosd.tr{top:60px}.hosd.tl{left:16px}.hosd.tr{right:16px}.hname{left:14px;bottom:120px}.hside{left:16px;right:16px;text-align:left;bottom:24px}.hcred{}}
